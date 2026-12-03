@@ -148,7 +148,3 @@ Failure test: on `laptop-web-2` (Session Manager) run `sudo systemctl stop nginx
 | App traffic accepted only from the ALB security group | Met (app-sg rule source = alb-sg) |
 | Unhealthy-target scenario demonstrated and explained | Demonstrated (502 window, later all-200 run) |
 
-## Optional challenges (not implemented)
-
-- Auto Scaling (min 2, max 3, ELB health checks, CPU target tracking) with instructor approval.
-- HTTPS with an ACM certificate on an ALB `443` listener and an HTTP-to-HTTPS redirect.
